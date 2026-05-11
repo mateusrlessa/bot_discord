@@ -1,29 +1,8 @@
 # MeuBot - Bot Discord em Elixir
 
-## ⚡ MODO APRESENTAÇÃO (Tudo Já Instalado)
-
-Se o computador **já tem tudo** (Elixir, projeto clonado, token pronto), é só:
-
-```powershell
-# 1. Defina o token
-$env:DISCORD_BOT_TOKEN="seu_token_aqui"
-
-# 2. Vá para a pasta
-cd C:\Users\Matheus\Downloads\bot_discord-main\bot_discord-main
-
-# 3. Rode o bot
-cmd /c mix run --no-halt
-```
-
-**Pronto! Bot está rodando! 🚀**
-
-Teste no Discord: `!ping`, `!clima São Paulo`, `!cep 01310100`, etc.
-
----
 
 ## Divulgação de Uso de IA
 
-**GitHub Copilot foi utilizado durante o desenvolvimento deste projeto.**
 
 Durante a implementação, usei GitHub Copilot como ferramenta de assistência para:
 - Sugestões de sintaxe Elixir
@@ -105,7 +84,7 @@ MeuBot.Application (Supervisor)
 
 ```powershell
 # 1. Vá para a pasta do projeto
-cd C:\Users\Matheus\Downloads\bot_discord-main\bot_discord-main
+cd C:\Users\Matheus
 
 # 2. Defina o token (substitua pelo seu)
 $env:DISCORD_BOT_TOKEN="seu_token_aqui"
